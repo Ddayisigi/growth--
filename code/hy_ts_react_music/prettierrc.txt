@@ -1,0 +1,8 @@
+{
+  "useTabs": false,// 是否使用制表符而不是空格
+  "semi": true,// 是否在语句末尾添加分号
+  "trailingComma": "none",// 是否在对象字面量属性值前添加逗号
+  "singleQuote": true,// 是否使用单引号而不是双引号
+  "printWidth": 80,// 打印宽度
+  "tabWidth": 2,// 制表符宽度
+}
